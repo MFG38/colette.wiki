@@ -14,11 +14,21 @@ Here's a list of Colette's main features:
 - **Simple but powerful list management** - Add, remove and edit entries, mark them as completed, sort your todo list etc.
 - **Easy storage** - Colette stores the todo list into a human-readable file that can be modified with a text editor if desired.
 
-## Installation and usage
+## Installation
 
-As of right now, the only way to install Colette is to build it from source. Refer to the instructions on the **Building Colette** page.
+### From the archive
 
-Usage instructions for Colette are covered on the **Basic usage** page.
+1. Download **colette-*.zip** from the Releases section of the GitHub repository.
+2. Unzip the entire contents of colette-*.zip to a folder of your choice.
+3. Add the following line to your shell configuration file:
+
+    `PATH=$PATH:/path/to/extracted/binary`
+
+Once you have performed the steps above, you can launch Colette by simply typing `colette` into the terminal.
+
+### From source
+
+Refer to the instructions on the **[Building Colette](./building-colette)** page.
 
 ## License
 
