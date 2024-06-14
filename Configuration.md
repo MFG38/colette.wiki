@@ -42,15 +42,15 @@ When this setting is `true`, Colette will automatically start in test mode. When
 
 ### task_completed_color (default: GREEN)
 
-Sets the display color(s) for completed tasks in the output of the **[list](./cmd/list.md)** command. See [Color options](#color-options) for available values.
+Sets the display color(s) for completed tasks in the output of the **[list](Commands#list)** command. See [Color options](#color-options) for available values.
 
 ### task_due_soon_color (default: BLACK + REDB)
 
-Sets the display color(s) for tasks with due dates either today or tomorrow in the output of the **[list](./cmd/list.md)** command. See [Color options](#color-options) for available values.
+Sets the display color(s) for tasks with due dates either today or tomorrow in the output of the **[list](Commands#list)** command. See [Color options](#color-options) for available values.
 
 ### task_expired_color (default: BLACK + PURPLEB)
 
-Sets the display color(s) for tasks with passed due dates in the output of the **[list](./cmd/list.md)** command. See [Color options](#color-options) for available values.
+Sets the display color(s) for tasks with passed due dates in the output of the **[list](Commands#list)** command. See [Color options](#color-options) for available values.
 
 ### warning_msg_color (default: YELLOW)
 
