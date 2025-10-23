@@ -94,7 +94,7 @@ Searches the todo list for entries with the given description and prints all fou
 
 ## sort
 
-Sorts the todo list by a given key. The key can be either **desc(ription)**, **type**, **deadline** or **status**.
+Sorts the todo list by a given key. The key can be either **desc(ription)**, **t(ype)**, **deadline**/**dl** or **s(tatus)**.
 
 ---
 
